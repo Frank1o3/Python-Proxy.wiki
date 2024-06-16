@@ -4,13 +4,14 @@ A proxy server acts as an intermediary between clients seeking resources from ot
 # What This Repository Is
 This repository contains a Python-based proxy server application designed to handle HTTP requests and responses. It's built to be easily deployable through Docker, making it accessible for both development and production environments. The application leverages asynchronous I/O operations to efficiently manage connections and data transfer, ensuring high performance and scalability.
 
-#Key Features
+# Key Features
 HTTP Request and Response Handling: The application can intercept, modify, and forward HTTP requests and responses between clients and target servers.
 SSL Certificate Management: Utilizes the certifi package for handling SSL certificates, enhancing security during HTTPS communications.
 Caching Mechanism: Implements a caching strategy to store frequently accessed HTTP responses, reducing latency and bandwidth usage.
 Blocking Access to Sites: Supports blocking access to specific sites based on a predefined list, enhancing content control and security.
 Asynchronous Operations: Leverages asyncio for non-blocking I/O operations, improving the application's responsiveness and throughput.
-Getting Started
+
+# Getting Started
 Prerequisites
 Python 3.12.3 or higher.
 Docker (optional, for containerization).
@@ -22,6 +23,7 @@ bash
 Copy code
 git clone https://github.com/yourusername/python-proxy.git
 Navigate to the Project Directory
+
 bash
 Copy code
 cd python-proxy
@@ -43,15 +45,16 @@ bash
 Copy code
 python app/Proxy.py
 Using Docker
+
 bash
 Copy code
 docker run -d --restart unless-stopped -p 8081:8080 -e SERVER_PORT=8080 --name my_proxy_server proxy-server
 Usage
 Once the application is running, it listens for HTTP requests on the configured IP and port. It logs information about incoming requests and responses, including details about detected network interfaces. Users can interact with the proxy server via standard HTTP requests, benefiting from its caching capabilities, SSL support, and site blocking features.
 
-Detailed File and Code Explanation
+# Detailed File and Code Explanation
 app/Proxy.py
-This is the main file where the proxy server logic is implemented. It handles the core functionality such as request interception, response modification, and forwarding.
+This is the main file where the proxy server logic is implemented. It handles the core functionality such as request interception, response modification, and forwarding.\n
 
 HTTP Handling: Handles HTTP methods and manages connections to target servers.
 Asynchronous I/O: Uses asyncio for managing multiple connections concurrently.

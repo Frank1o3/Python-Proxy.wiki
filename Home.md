@@ -54,12 +54,12 @@ Once the application is running, it listens for HTTP requests on the configured 
 
 # Detailed File and Code Explanation
 app/Proxy.py
-This is the main file where the proxy server logic is implemented. It handles the core functionality such as request interception, response modification, and forwarding.\n
+This is the main file where the proxy server logic is implemented. It handles the core functionality such as request interception, response modification, and forwarding.
 
 HTTP Handling: Handles HTTP methods and manages connections to target servers.
 Asynchronous I/O: Uses asyncio for managing multiple connections concurrently.
 
-#Core Functions
+# Core Functions
 handle_client: Manages incoming client connections.
 handle_connect: Handles HTTPS CONNECT requests.
 serve_blocked_page: Sends a blocked access response.

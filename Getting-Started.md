@@ -45,38 +45,6 @@ This is the main file where the proxy server logic is implemented. It handles th
 HTTP Handling: Handles HTTP methods and manages connections to target servers.
 Asynchronous I/O: Uses asyncio for managing multiple connections concurrently.
 
-# Core Functions
-handle_client: Manages incoming client connections.
-handle_connect: Handles HTTPS CONNECT requests.
-serve_blocked_page: Sends a blocked access response.
-handle_http: Manages regular HTTP requests.
-relay: Relays data between client and target server.
-save_cache: Saves cache to disk.
-evict_cache_items: Evicts least used cache items.
-load_cache: Loads cache from disk.
-get_server_address: Retrieves server IP and port from environment variables.
-main: Starts the proxy server.
-app/caching.py (If applicable)
-Manages the caching mechanism.
-
-Cache Storage: Stores frequently accessed responses.
-Cache Retrieval: Retrieves responses from the cache.
-app/ssl_manager.py (If applicable)
-Manages SSL certificates using the certifi package.
-
-Certificate Verification: Verifies SSL certificates for secure connections.
-SSL Context: Creates and manages SSL contexts for HTTPS connections.
-app/blocking.py (If applicable)
-Handles blocking access to specific sites.
-
-Block List: Maintains and checks the block list.
-Blocking Mechanism: Blocks requests to blacklisted sites.
-Configuration
-Config File
-Provides details on how to configure the proxy server settings such as port number, cache size, and block list.
-
-yaml
-Copy code
 # config.yaml example
 server:
   port: 8080
